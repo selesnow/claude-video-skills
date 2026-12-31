@@ -1,6 +1,6 @@
 ---
 name: travel-video-editing
-description: Монтаж тревел-роликов и видео о жизни за границей: порядок кадров, смена планов и сцен, длина кадра, склейки, закадровый голос и звук, разбор готовой секвенции Premiere Pro. Use when asked to edit or assemble a travel/vlog video, build a rough cut or Premiere XML, order shots, choose durations or transitions, or review the montage of an existing sequence ("проверь монтаж", "расставь кадры", "собери черновик").
+description: "Монтаж тревел-роликов и видео о жизни за границей: порядок кадров, смена планов и сцен, длина кадра, склейки, закадровый голос и звук, разбор готовой секвенции Premiere Pro. Use when asked to edit or assemble a travel/vlog video, build a rough cut or Premiere XML, order shots, choose durations or transitions, or review the montage of an existing sequence (\"проверь монтаж\", \"расставь кадры\", \"собери черновик\")."
 ---
 
 # Монтаж тревел-ролика
